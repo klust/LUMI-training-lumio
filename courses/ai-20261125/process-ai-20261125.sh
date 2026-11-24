@@ -117,7 +117,7 @@ function copy_to_repo {
 
 echo -e "\nProcessing materials..."
 
-copy_to_repo public "$SLIDES/01_Introduction_to_LUMI/0-lumi-pre-intro-1.pdf"                                                                  "LUMI-$training-00-Course_Introduction.pdf"
+copy_to_repo public "$SLIDES/01_Introduction_to_LUMI/0-lumi-pre-intro.pdf"                                                                  "LUMI-$training-00-Course_Introduction.pdf"
 copy_to_repo public "$SLIDES/01_Introduction_to_LUMI/1-lumi-intro.pdf"                                                                        "LUMI-$training-01-Lumi_intro.pdf"
 copy_to_repo public "$SLIDES/02_Using_the_LUMI_web-interface/Using LUMI web UI.pdf"                                                           "LUMI-$training-02-Using_LUMI_web_UI.pdf"
 copy_to_repo public "$SLIDES/03_Your_first_AI_training_job_on_LUMI/First AI job on LUMI.pdf"                                                  "LUMI-$training-03-First_AI_job.pdf"
