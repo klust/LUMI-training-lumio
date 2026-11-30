@@ -84,7 +84,7 @@ copy_to_repo public E03_FirstJob
 copy_to_repo public 04_CheckingGPU
 copy_to_repo public E04_CheckingGPU
 copy_to_repo public 05_RunningContainers
-copy_to_repo public E05_RunningContainers
+#copy_to_repo public E05_RunningContainers
 copy_to_repo public 06_BuildingContainers
 copy_to_repo public E06_BuildingContainers
 copy_to_repo public 07_VirtualEnvironments
@@ -94,4 +94,4 @@ copy_to_repo public 09_ExtremeScale
 copy_to_repo public E09_ExtremeScale
 copy_to_repo public 10_TrainingData
 copy_to_repo public 11_Coupling
-copy_to_repo public E12_Conclusions
+#copy_to_repo public E12_Conclusions

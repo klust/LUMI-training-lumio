@@ -9,7 +9,7 @@ SLIDES="2026-11 AI workshop"
 # Additional variables
 # - Pack the exercises in a tar file
 #   This requires that the GitHub tag is made.
-pack_exercises=01
+pack_exercises=1
 training_tag=20261125
 
 #
@@ -127,7 +127,7 @@ copy_to_repo public "$SLIDES/06_Bulding_containers_from_conda_pip_environments/6
 copy_to_repo public "$SLIDES/07_Extending_containers_with_virtual_environments_for_faster_testing/LUMI_07_virtual_environments.pdf"           "LUMI-$training-07-Extending_containers.pdf"
 copy_to_repo public "$SLIDES/08_Scaling_to_multiple_GPUs/Scaling AI to multiple GPUs.pdf"                                                     "LUMI-$training-08-Scaling_multiple_GPUs.pdf"
 copy_to_repo public "$SLIDES/09_Extreme_scale_AI/Session-09- Extreme scale AI training on LUMI.pdf"                                           "LUMI-$training-09-Extreme_scale_AI.pdf"
-copy_to_repo public "$SLIDES/09b_Loading_training_data/Training_Data_on_LUMI.pdf"                                                             "LUMI-$training-10-Training_Data_on_LUMI.pdf"
+copy_to_repo public "$SLIDES/09b_Loading_training_data/Loading_Training_Data_on_LUMI.pdf"                                                     "LUMI-$training-10-Training_Data_on_LUMI.pdf"
 copy_to_repo public "$SLIDES/10_Coupling_AI_and_Simulation/Coupling_Simulation_and_AI.pdf"                                                    "LUMI-$training-11-Coupling_Simulation_and_AI.pdf"
 
 copy_to_repo public "${training}-Getting_Started_with_AI_workshop.tar"               "${training}-Getting_Started_with_AI_workshop.tar"
